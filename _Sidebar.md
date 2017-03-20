@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home] (https://github.com/lyvanthien/tutorial/wiki)
+* [Home](https://github.com/lyvanthien/tutorial/wiki)
 
 **Getting Started on Windows**
 
